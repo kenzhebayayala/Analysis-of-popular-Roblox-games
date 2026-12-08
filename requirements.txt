@@ -1,1 +1,4 @@
 playwright>=1.40
+pandas>=2.0
+# Airflow must be installed with the official constraints file (see README):
+apache-airflow==2.10.5
